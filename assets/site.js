@@ -509,7 +509,7 @@ if (refsGrid && sortBtns.length) {
 
   const items = navEl.querySelectorAll('.nav-links > li');
   const page = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
-  const OFFICE_PAGES = new Set(['istanbul.html', 'london.html', 'middle-east-asia.html']);
+  const OFFICE_PAGES = new Set(['istanbul.html', 'middle-east-asia.html']);
 
   const setActive = li => {
     items.forEach(i => i.classList.remove('nav-active'));

@@ -78,7 +78,6 @@ def services_block(links) -> str:
 
 OFFICES_BLOCK = """
         <li><a href="istanbul.html"><span data-lang="tr">İstanbul Ofisi</span><span data-lang="en">Istanbul Office</span><span data-lang="ru">Офис в Стамбуле</span></a></li>
-        <li><a href="london.html"><span data-lang="tr">Londra Ofisi</span><span data-lang="en">London Office</span><span data-lang="ru">Офис в Лондоне</span></a></li>
         <li><a href="middle-east-asia.html"><span data-lang="tr">Orta Doğu ve Asya Ofisi</span><span data-lang="en">Middle East &amp; Asia Office</span><span data-lang="ru">Офис на Ближнем Востоке и в Азии</span></a></li>"""
 
 def patch_company(text: str, is_index: bool) -> str:
@@ -137,7 +136,7 @@ def patch_company(text: str, is_index: bool) -> str:
 
 
 def main() -> None:
-    office_pages = {'istanbul.html', 'london.html', 'middle-east-asia.html'}
+    office_pages = {'istanbul.html', 'middle-east-asia.html'}
 
     for path in sorted(ROOT.glob('*.html')):
         text = path.read_text(encoding='utf-8')
