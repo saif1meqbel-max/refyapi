@@ -10,6 +10,23 @@ function setLang(l) {
   document.documentElement.classList.remove('lang-en', 'lang-ru');
   if (l !== 'tr') document.documentElement.classList.add('lang-' + l);
   document.querySelectorAll('.lbtn').forEach(b => b.classList.toggle('on', b.textContent.trim().toLowerCase() === l));
+  applySeoLang(l);
+}
+
+// Keep the tab title and meta description in the same language as the page.
+// project.html sets its own (project-render.js), so it has no seo-i18n block.
+function applySeoLang(l) {
+  const el = document.getElementById('seo-i18n');
+  if (!el) return;
+  let data;
+  try { data = JSON.parse(el.textContent); } catch (_) { return; }
+  if (data.title && data.title[l]) document.title = data.title[l];
+  const set = (sel, val) => { const m = document.querySelector(sel); if (m && val) m.setAttribute('content', val); };
+  if (data.desc) {
+    set('meta[name="description"]', data.desc[l]);
+    set('meta[property="og:description"]', data.desc[l]);
+  }
+  if (data.title) set('meta[property="og:title"]', data.title[l]);
 }
 
 (function initLang() {
@@ -17,6 +34,11 @@ function setLang(l) {
   try {
     const stored = localStorage.getItem(LANG_KEY);
     if (stored && VALID_LANGS.has(stored)) l = stored;
+  } catch (_) {}
+  // A link like index.html?lang=en wins over the saved choice, so people can share a language.
+  try {
+    const fromUrl = new URLSearchParams(location.search).get('lang');
+    if (fromUrl && VALID_LANGS.has(fromUrl.toLowerCase())) l = fromUrl.toLowerCase();
   } catch (_) {}
   setLang(l);
 })();

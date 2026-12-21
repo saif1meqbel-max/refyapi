@@ -2,7 +2,7 @@
 window.REF_PROJECTS = [
   {
     "id": "ref01",
-    "img": "assets/projects/ref01-bera-otel.jpg",
+    "img": "assets/projects/ref01-bera-otel.webp",
     "alt": "Bera Otel Antalya",
     "year": "2007",
     "country": "turkey",
@@ -46,7 +46,7 @@ window.REF_PROJECTS = [
   },
   {
     "id": "ref03",
-    "img": "assets/projects/ref03-mega-rostov.jpg",
+    "img": "assets/projects/ref03-mega-rostov.webp",
     "alt": "Mega Rostov Alışveriş Merkezi",
     "year": "2008",
     "country": "russia",
@@ -68,7 +68,7 @@ window.REF_PROJECTS = [
   },
   {
     "id": "ref04",
-    "img": "assets/projects/ref04-savunma-bakanligi.jpg",
+    "img": "assets/projects/ref04-savunma-bakanligi.webp",
     "alt": "Savunma Bakanlığı Olağanüstü Hal Bakanlığı",
     "year": "2011",
     "country": "turkmenistan",
@@ -156,7 +156,7 @@ window.REF_PROJECTS = [
   },
   {
     "id": "ref08",
-    "img": "assets/projects/ref08-petrol-gaz-universitesi.jpg",
+    "img": "assets/projects/ref08-petrol-gaz-universitesi.webp",
     "alt": "Uluslararası Petrol ve Gaz Üniversitesi",
     "year": "2012",
     "country": "turkmenistan",
@@ -200,7 +200,7 @@ window.REF_PROJECTS = [
   },
   {
     "id": "ref10",
-    "img": "assets/projects/ref10-prezident-otel.jpg",
+    "img": "assets/projects/ref10-prezident-otel.webp",
     "alt": "President Hotel Minsk",
     "year": "2013",
     "country": "belarus",
@@ -222,7 +222,7 @@ window.REF_PROJECTS = [
   },
   {
     "id": "ref11",
-    "img": "assets/projects/ref11-oyala-hukumet-konagi.jpg",
+    "img": "assets/projects/ref11-oyala-hukumet-konagi.webp",
     "alt": "Oyala Hükümet Konağı",
     "year": "2013",
     "country": "equatorial-guinea",
@@ -244,7 +244,7 @@ window.REF_PROJECTS = [
   },
   {
     "id": "ref12",
-    "img": "assets/projects/ref12-rixos-downtown.jpg",
+    "img": "assets/projects/ref12-rixos-downtown.webp",
     "alt": "Rixos Downtown Otel",
     "year": "2013",
     "country": "turkey",
@@ -288,7 +288,7 @@ window.REF_PROJECTS = [
   },
   {
     "id": "ref14",
-    "img": "assets/projects/ref14-marmermer-plaza.jpg",
+    "img": "assets/projects/ref14-marmermer-plaza.webp",
     "alt": "Marmermer Plaza",
     "year": "2016",
     "country": "turkey",
@@ -310,7 +310,7 @@ window.REF_PROJECTS = [
   },
   {
     "id": "ref15",
-    "img": "assets/projects/ref15-ari-apartmani.jpg",
+    "img": "assets/projects/ref15-ari-apartmani.webp",
     "alt": "Arı Apartmanı",
     "year": "2017",
     "country": "turkey",
@@ -332,7 +332,7 @@ window.REF_PROJECTS = [
   },
   {
     "id": "ref16",
-    "img": "assets/projects/ref16-ege-universitesi-hastanesi.jpg",
+    "img": "assets/projects/ref16-ege-universitesi-hastanesi.webp",
     "alt": "Ege Üniversitesi Hastanesi",
     "year": "2018",
     "country": "turkey",
@@ -398,7 +398,7 @@ window.REF_PROJECTS = [
   },
   {
     "id": "ref19",
-    "img": "assets/projects/ref19-thy-bakim-merkezi.jpg",
+    "img": "assets/projects/ref19-thy-bakim-merkezi.webp",
     "alt": "THY Bakım Onarım ve Modifikasyon Merkezi",
     "year": "2017",
     "country": "turkey",
@@ -420,7 +420,7 @@ window.REF_PROJECTS = [
   },
   {
     "id": "ref20",
-    "img": "assets/projects/ref20-kempinski-bodrum.jpg",
+    "img": "assets/projects/ref20-kempinski-bodrum.webp",
     "alt": "Kempinski Residences Barbaros Reserve Bodrum",
     "year": "2017",
     "country": "turkey",
@@ -442,7 +442,7 @@ window.REF_PROJECTS = [
   },
   {
     "id": "ref21",
-    "img": "assets/projects/ref21-otrobanda-hastanesi.jpg",
+    "img": "assets/projects/ref21-otrobanda-hastanesi.webp",
     "alt": "Curaçao Medical Center",
     "year": "2020",
     "country": "curacao",
@@ -464,7 +464,7 @@ window.REF_PROJECTS = [
   },
   {
     "id": "ref22",
-    "img": "assets/projects/ref22-ref-plaza.jpg",
+    "img": "assets/projects/ref22-ref-plaza.webp",
     "alt": "Ref Plaza",
     "year": "2016",
     "country": "turkey",
@@ -552,7 +552,7 @@ window.REF_PROJECTS = [
   },
   {
     "id": "ref26",
-    "img": "assets/projects/ref26-anadolu-saglik-merkezi.jpg",
+    "img": "assets/projects/ref26-anadolu-saglik-merkezi.webp",
     "alt": "Anadolu Sağlık Merkezi",
     "year": "2005",
     "country": "turkey",
@@ -574,7 +574,7 @@ window.REF_PROJECTS = [
   },
   {
     "id": "ref28",
-    "img": "assets/projects/ref28-bishkek-vefa-center.jpg",
+    "img": "assets/projects/ref28-bishkek-vefa-center.webp",
     "alt": "Bişkek Vefa Center AVM",
     "year": "2020",
     "country": "kyrgyzstan",
@@ -596,7 +596,7 @@ window.REF_PROJECTS = [
   },
   {
     "id": "ref29",
-    "img": "assets/projects/ref29-dushanbe-vefa-center.jpg",
+    "img": "assets/projects/ref29-dushanbe-vefa-center.webp",
     "alt": "Duşanbe Vefa Center AVM",
     "year": "2020",
     "country": "tajikistan",
@@ -618,7 +618,7 @@ window.REF_PROJECTS = [
   },
   {
     "id": "ref32",
-    "img": "assets/projects/ref32-halkbank-headquarters.png",
+    "img": "assets/projects/ref32-halkbank-headquarters.webp",
     "alt": "Halkbank Genel Müdürlük",
     "year": "2025",
     "country": "turkey",
@@ -640,7 +640,7 @@ window.REF_PROJECTS = [
   },
   {
     "id": "ref33",
-    "img": "assets/projects/ref33-rixos-pera-istanbul.png",
+    "img": "assets/projects/ref33-rixos-pera-istanbul.webp",
     "alt": "Rixos Pera Istanbul",
     "year": "2020",
     "country": "turkey",
@@ -662,7 +662,7 @@ window.REF_PROJECTS = [
   },
   {
     "id": "ref34",
-    "img": "assets/projects/ref34-regnum-carya-antalya.png",
+    "img": "assets/projects/ref34-regnum-carya-antalya.webp",
     "alt": "Regnum Carya Golf ve Spa Resort",
     "year": "2023",
     "country": "turkey",
@@ -706,7 +706,7 @@ window.REF_PROJECTS = [
   },
   {
     "id": "ref36",
-    "img": "assets/projects/ref36-mersin-sisecam-fabrikasi.png",
+    "img": "assets/projects/ref36-mersin-sisecam-fabrikasi.webp",
     "alt": "Mersin Şişecam Fabrikası",
     "year": "2024",
     "country": "turkey",
@@ -728,7 +728,7 @@ window.REF_PROJECTS = [
   },
   {
     "id": "ref37",
-    "img": "assets/projects/ref37-istanbul-panorama-evleri.png",
+    "img": "assets/projects/ref37-istanbul-panorama-evleri.webp",
     "alt": "İstanbul Panorama Evleri",
     "year": "2019",
     "country": "turkey",
@@ -750,7 +750,7 @@ window.REF_PROJECTS = [
   },
   {
     "id": "ref38",
-    "img": "assets/projects/ref38-tashkent-airport.png",
+    "img": "assets/projects/ref38-tashkent-airport.webp",
     "alt": "Taşkent Uluslararası Havalimanı",
     "year": "2019",
     "country": "uzbekistan",

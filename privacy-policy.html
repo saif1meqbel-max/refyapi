@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <script>try{var l=localStorage.getItem('refyapi-lang');if(l==='en'||l==='ru')document.documentElement.classList.add('lang-'+l);}catch(e){}</script>
+  <script>try{var q=new URLSearchParams(location.search).get('lang');q=q&&q.toLowerCase();var l=(q==='tr'||q==='en'||q==='ru')?q:localStorage.getItem('refyapi-lang');if(l==='en'||l==='ru')document.documentElement.classList.add('lang-'+l);}catch(e){}</script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" href="assets/logo-icon.png?v=3" type="image/png" />
@@ -10,7 +10,21 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/site.css?v=79" />
+  <!-- seo:start -->
+  <meta name="description" content="REF YAPI kişisel verilerin nasıl toplandığını, kullanıldığını ve korunduğunu açıklayan gizlilik politikası." />
+  <link rel="canonical" href="https://saif1meqbel-max.github.io/refyapi/privacy-policy.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="REF YAPI" />
+  <meta property="og:title" content="Gizlilik Politikası — REF YAPI" />
+  <meta property="og:description" content="REF YAPI kişisel verilerin nasıl toplandığını, kullanıldığını ve korunduğunu açıklayan gizlilik politikası." />
+  <meta property="og:image" content="https://saif1meqbel-max.github.io/refyapi/assets/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta property="og:url" content="https://saif1meqbel-max.github.io/refyapi/privacy-policy.html" />
+  <script type="application/json" id="seo-i18n">{"title": {"tr": "Gizlilik Politikası — REF YAPI", "en": "Privacy Policy — REF YAPI", "ru": "Политика конфиденциальности — REF YAPI"}, "desc": {"tr": "REF YAPI kişisel verilerin nasıl toplandığını, kullanıldığını ve korunduğunu açıklayan gizlilik politikası.", "en": "REF YAPI privacy policy: how personal data is collected, used and protected.", "ru": "Политика конфиденциальности REF YAPI: как собираются, используются и защищаются персональные данные."}}</script>
+  <!-- seo:end -->
+  <link rel="stylesheet" href="assets/site.css?v=80" />
 </head>
 <body>
 
@@ -313,7 +327,7 @@ and other data that may be required to provide Website services and that qualify
     </div>
 
     <div class="ft-office">
-      <p class="ft-col-head"><span data-lang="tr">REF YAPI Türkiye</span><span data-lang="en">Ref Construction Türkiye</span><span data-lang="ru">Ref Construction Türkiye</span></p>
+      <p class="ft-col-head"><span data-lang="tr">REF YAPI Türkiye</span><span data-lang="en">REF YAPI Türkiye</span><span data-lang="ru">REF YAPI Türkiye</span></p>
       <address class="ft-addr">
         <span class="ft-addr-line"><span data-lang="tr">Gülsuyu Mah. Lefke Sk. Tuğcu Plaza No:16/17, Maltepe / İstanbul</span><span data-lang="en">Gülsuyu Neighborhood, Lefke Street, Tuğcu Plaza No:16/17, Maltepe / Istanbul</span><span data-lang="ru">Гюльсую, ул. Лефке, Tuğcu Plaza No:16/17, Мальтепе / Стамбул</span></span>
         <a href="tel:+902164413350">Tel: +90 216 441 33 50</a>
@@ -323,7 +337,7 @@ and other data that may be required to provide Website services and that qualify
     </div>
 
     <div class="ft-office">
-      <p class="ft-col-head"><span data-lang="tr">REF YAPI Özbekistan</span><span data-lang="en">Ref Construction Uzbekistan</span><span data-lang="ru">Ref Construction Uzbekistan</span></p>
+      <p class="ft-col-head"><span data-lang="tr">REF YAPI Özbekistan</span><span data-lang="en">REF YAPI Uzbekistan</span><span data-lang="ru">REF YAPI Uzbekistan</span></p>
       <address class="ft-addr">
         <span class="ft-addr-line"><span data-lang="tr">Mirabad rayon, İstikbol cad., Arash Business Center No:34 D:319, Taşkent</span><span data-lang="en">Mirabad district, Istikbol Street, Arash Business Center No:34 D:319, Tashkent</span><span data-lang="ru">р-н Мирабад, ул. Истикбол, Arash Business Center No:34 D:319, Ташкент</span></span>
         <a href="tel:+998781294949">Tel: +998 78 129 49 49</a>
@@ -353,6 +367,6 @@ and other data that may be required to provide Website services and that qualify
   </div>
 </footer>
 
-<script src="assets/site.js?v=52"></script>
+<script src="assets/site.js?v=53"></script>
 </body>
 </html>

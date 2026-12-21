@@ -1,17 +1,30 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <script>try{var l=localStorage.getItem('refyapi-lang');if(l==='en'||l==='ru')document.documentElement.classList.add('lang-'+l);}catch(e){}</script>
+  <script>try{var q=new URLSearchParams(location.search).get('lang');q=q&&q.toLowerCase();var l=(q==='tr'||q==='en'||q==='ru')?q:localStorage.getItem('refyapi-lang');if(l==='en'||l==='ru')document.documentElement.classList.add('lang-'+l);}catch(e){}</script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" href="assets/logo-icon.png?v=3" type="image/png" />
   <link rel="apple-touch-icon" href="assets/logo-icon.png?v=3" />
   <title>Hakkımızda — REF YAPI</title>
-  <meta name="description" content="REF YAPI — 2012'den bu yana konut, ticari ve endüstriyel yapılarda anahtar teslim inşaat. İstanbul ve Taşkent ofisleri." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/site.css?v=79" />
+  <!-- seo:start -->
+  <meta name="description" content="REF YAPI 2012'de Türkiye'de kuruldu. Hikâyemiz, çalışma standartlarımız ve İstanbul ile Taşkent ofislerimiz." />
+  <link rel="canonical" href="https://saif1meqbel-max.github.io/refyapi/hakkimizda.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="REF YAPI" />
+  <meta property="og:title" content="Hakkımızda — REF YAPI" />
+  <meta property="og:description" content="REF YAPI 2012'de Türkiye'de kuruldu. Hikâyemiz, çalışma standartlarımız ve İstanbul ile Taşkent ofislerimiz." />
+  <meta property="og:image" content="https://saif1meqbel-max.github.io/refyapi/assets/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta property="og:url" content="https://saif1meqbel-max.github.io/refyapi/hakkimizda.html" />
+  <script type="application/json" id="seo-i18n">{"title": {"tr": "Hakkımızda — REF YAPI", "en": "About Us — REF YAPI", "ru": "О компании — REF YAPI"}, "desc": {"tr": "REF YAPI 2012'de Türkiye'de kuruldu. Hikâyemiz, çalışma standartlarımız ve İstanbul ile Taşkent ofislerimiz.", "en": "REF YAPI was founded in Turkey in 2012. Our story, our working standards and our offices in Istanbul and Tashkent.", "ru": "REF YAPI основана в Турции в 2012 году. Наша история, стандарты работы и офисы в Стамбуле и Ташкенте."}}</script>
+  <!-- seo:end -->
+  <link rel="stylesheet" href="assets/site.css?v=80" />
 </head>
 <body data-base="about">
 
@@ -47,7 +60,7 @@
 
 <!-- HERO -->
 <section class="svc-hero about-hero">
-  <div class="svc-hero-bg about-hero-bg" style="background-image:url('assets/hero-ref-plaza.jpg')"></div>
+  <div class="svc-hero-bg about-hero-bg" style="background-image:url('assets/hero-ref-plaza.webp')"></div>
   <div class="svc-hero-content">
     <nav class="crumb" aria-label="breadcrumb">
       <a href="index.html"><span data-lang="tr">Ana Sayfa</span><span data-lang="en">Home</span><span data-lang="ru">Главная</span></a>
@@ -94,7 +107,7 @@
 <section class="ab-story">
   <div class="wrap ab-story-inner">
     <figure class="ab-story-fig rvl">
-      <img src="assets/projects/ref32-halkbank-headquarters.png" alt="Halkbank Genel Müdürlük, İstanbul" loading="lazy" />
+      <img src="assets/projects/ref32-halkbank-headquarters.webp" alt="Halkbank Genel Müdürlük, İstanbul" loading="lazy" />
     </figure>
     <div class="ab-story-copy rvr">
       <p class="eyebrow"><span data-lang="tr">Yaklaşımımız</span><span data-lang="en">Our approach</span><span data-lang="ru">Наш подход</span></p>
@@ -199,7 +212,7 @@
     </div>
 
     <div class="ft-office">
-      <p class="ft-col-head"><span data-lang="tr">REF YAPI Türkiye</span><span data-lang="en">Ref Construction Türkiye</span><span data-lang="ru">Ref Construction Türkiye</span></p>
+      <p class="ft-col-head"><span data-lang="tr">REF YAPI Türkiye</span><span data-lang="en">REF YAPI Türkiye</span><span data-lang="ru">REF YAPI Türkiye</span></p>
       <address class="ft-addr">
         <span class="ft-addr-line"><span data-lang="tr">Gülsuyu Mah. Lefke Sk. Tuğcu Plaza No:16/17, Maltepe / İstanbul</span><span data-lang="en">Gülsuyu Neighborhood, Lefke Street, Tuğcu Plaza No:16/17, Maltepe / Istanbul</span><span data-lang="ru">Гюльсую, ул. Лефке, Tuğcu Plaza No:16/17, Мальтепе / Стамбул</span></span>
         <a href="tel:+902164413350">Tel: +90 216 441 33 50</a>
@@ -209,7 +222,7 @@
     </div>
 
     <div class="ft-office">
-      <p class="ft-col-head"><span data-lang="tr">REF YAPI Özbekistan</span><span data-lang="en">Ref Construction Uzbekistan</span><span data-lang="ru">Ref Construction Uzbekistan</span></p>
+      <p class="ft-col-head"><span data-lang="tr">REF YAPI Özbekistan</span><span data-lang="en">REF YAPI Uzbekistan</span><span data-lang="ru">REF YAPI Uzbekistan</span></p>
       <address class="ft-addr">
         <span class="ft-addr-line"><span data-lang="tr">Mirabad rayon, İstikbol cad., Arash Business Center No:34 D:319, Taşkent</span><span data-lang="en">Mirabad district, Istikbol Street, Arash Business Center No:34 D:319, Tashkent</span><span data-lang="ru">р-н Мирабад, ул. Истикбол, Arash Business Center No:34 D:319, Ташкент</span></span>
         <a href="tel:+998781294949">Tel: +998 78 129 49 49</a>
@@ -239,6 +252,6 @@
   </div>
 </footer>
 
-<script src="assets/site.js?v=52"></script>
+<script src="assets/site.js?v=53"></script>
 </body>
 </html>
